@@ -21,6 +21,8 @@ This server implementation is written in C# using .NET Core 3.0, and can be host
 
 [nxtp](https://github.com/kgaughan/nxtp) is another Go server and client implementation by [Keith Gaughan](https://github.com/kgaughan).
 
+[nxtp-py](https://github.com/holgerhunger/nxtp-py) is another Python server and test client implementation by [Holger Hunger](https://github.com/holgerhunger), with a ready-to-run Docker image. A public server runs at `nxtp.softmill.de:12300` (IPv4 and IPv6).
+
 A list of all known public servers is available [here](https://github.com/Threetwosevensixseven/nxtp/wiki/NXTP-Public-Servers).
 
 ## Protocol
